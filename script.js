@@ -13,19 +13,6 @@ const ENTRY = {
 };
 /* ========================================================= */
 
-/* =========================================================
-   📅 범쌤미팅 종료일 — 2026-12-12 이후 이 블록과
-   index.html의 #beomssamtalk-promo 섹션, 강의실 메뉴의
-   "범쌤미팅" 링크를 함께 제거할 것.
-   (마감일이 지나면 아래 코드가 배너를 자동으로 숨겨줌)
-   ========================================================= */
-const MEETING_DEADLINE = new Date("2026-12-12T00:00:00+09:00");
-if (new Date() >= MEETING_DEADLINE) {
-  const promo = document.getElementById("beomssamtalk-promo");
-  if (promo) promo.remove();
-}
-/* ========================================================= */
-
 // 모바일 메뉴 토글
 const navToggle = document.getElementById("navToggle");
 const nav = document.getElementById("nav");
